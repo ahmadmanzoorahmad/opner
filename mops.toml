@@ -14,7 +14,6 @@ path = ".old/src/backend/dist/backend.most"
 
 [canisters.backend.migrations]
 chain = "src/backend/migrations"
-check-limit = 1
 
 [toolchain]
 moc = "1.9.0"
